@@ -1,5 +1,3 @@
-# IMC451 - Definition
-
 **DISCLAIMER:** ***This content is not marketed to be fully complete, this is concise revision notes. Expect contents to be shorten or removed from the original notes. You have been warned.***
 
 **CONTENT DISPLAY:** ***For best display in mobile, you are recommended to switch view to Desktop Mode. (Chrome or Firefox for mobile works best.)***
